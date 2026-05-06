@@ -10,7 +10,7 @@ language: de
 
 narrator: Deutsch Female
 
-edit: true
+edit: https://github.dev/Ifi-DiAgnostiK-Project/Befragungen/blob/main/Teilnehmerbefragung_HWK.md
 date: 2025-07-28
 icon: https://raw.githubusercontent.com/Ifi-DiAgnostiK-Project/ifi-diagnostik-project.github.io/refs/heads/main/assets/img/Logo_234px.png
 logo: https://upload.wikimedia.org/wikipedia/commons/d/d7/Questionnaire-checklist-completed.png

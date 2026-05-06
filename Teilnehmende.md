@@ -2,7 +2,7 @@
 author: Sebastian Zug
 version: 0.0.1
 language: de
-edit: true
+edit: https://github.dev/Ifi-DiAgnostiK-Project/Befragungen/blob/main/Teilnehmende.md
 date: 2025-08-01
 comment: Fragebogen für Auszubildende
 title: Fragebogen

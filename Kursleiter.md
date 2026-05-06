@@ -2,7 +2,7 @@
 author: Sebastian Zug, Hilke Domsch, Volker Göhler, André Dietrich
 version: 0.0.2
 language: de
-edit: true
+edit: https://github.dev/Ifi-DiAgnostiK-Project/Befragungen/blob/main/Kursleiter.md
 date: 2025-08-01
 comment: Beobachtungsbogen für Lehrkräfte
 title: Beobachtungsbogen
