@@ -11,39 +11,40 @@ comment: >
 
 logo: ./assets/img/slogan_hero.jpg
 
+logo: https://ifi-diagnostik-project.github.io/assets/img/slogan_hero.jpg
+icon: https://ifi-diagnostik-project.github.io/assets/img/Logo_234px.png
+
 navbar:
   brand: >
     <span>
-    <img src="./assets/img/Logo_234px.png" style="height:28px;object-fit:contain;margin-right:8px;" alt="DiAgnostiK Logo">
+    <img src="https://ifi-diagnostik-project.github.io/assets/img/Logo_234px.png" style="height:28px;object-fit:contain;margin-right:8px;" alt="DiAgnostiK Logo">
     DiAgnostiK
     </span>
-  url: "index.html"
+  url: https://ifi-diagnostik-project.github.io
   background: "#1A2F5E"
   theme: dark
   links:
-    - label: Tischler
-      url: "tischler.html"
-    - label: SHK
-      url: "shk.html"
-    - label: Zahntechniker
-      url: "zahntechniker.html"
-    - label: Maler
-      url: "maler.html"
-    - label: Raumaustatter
-      url: "raumausstatter.html"
+    - label: Tischlerei
+      url: https://ifi-diagnostik-project.github.io/Tischlerei
+    - label: Sanitär, Heizung, Klima (SHK)
+      url: https://ifi-diagnostik-project.github.io/Sanitaer-Heizung-Klima/
+    - label: Zahntechnik
+      url: https://ifi-diagnostik-project.github.io/Zahntechnik
+    - label: Malerhandwerk
+      url: https://ifi-diagnostik-project.github.io/Malerhandwerk
+    - label: Raumaustattung
+      url: https://ifi-diagnostik-project.github.io/Raumausstatter
     - label: Belehrungen
-      url: "belehrungen.html"
+      url: https://ifi-diagnostik-project.github.io/Belehrung
     - label: Arbeits- und Gesundheitsschutz
-      url: "arbeits-und-gesundheitsschutz.html"
+      url: https://ifi-diagnostik-project.github.io/Arbeits--und-Gesundheitsschutz
     - label: Umfragen
-      url: "umfragen.html"
       active: true
+      url: https://ifi-diagnostik-project.github.io/Befragungen
     - label: Wissensspeicher
-      url: "wissensspeicher.html"
+      url: https://ifi-diagnostik-project.github.io/Wissensspeicher
     - label: Experimente
-      url: "experimente.html"
-    - label: Sonstige
-      url: "sonstige.html"
+      url: https://ifi-diagnostik-project.github.io/Experimente
 
 footer: >
   <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 py-1 w-100">
@@ -53,14 +54,14 @@ footer: >
     </div>
     <div class="text-center">
       <div class="text-uppercase small mb-1" style="letter-spacing:.07em;font-size:.72em;">Gefördert durch</div>
-      <img src="./assets/img/Kombi-EU-SN-horizontal.jpg" style="height:44px;max-width:100%;object-fit:contain;">
+      <img src="https://ifi-diagnostik-project.github.io/assets/img/Kombi-EU-SN-horizontal.jpg" style="height:44px;max-width:100%;object-fit:contain;">
     </div>
     <div class="text-md-end">
       <div class="text-uppercase small mb-1" style="letter-spacing:.07em;font-size:.72em;">Unsere Partner</div>
       <div class="d-flex flex-wrap gap-2 align-items-center justify-content-md-end">
-        <a href="https://www.gkz-ev.de/"><img src="./assets/img/gkz.jpg" style="height:40px;object-fit:contain;border-radius:4px;opacity:.8;" class="img-fluid" alt="GKZ"></a>
-        <a href="https://www.hwk-dresden.de/"><img src="./assets/img/hwk.png" style="height:40px;object-fit:contain;border-radius:4px;opacity:.8;" class="img-fluid" alt="HWK Dresden"></a>
-        <a href="https://tu-freiberg.de/"><img src="./assets/img/tubaf.png" style="height:40px;object-fit:contain;border-radius:4px;opacity:.8;" class="img-fluid" alt="TU Bergakademie Freiberg"></a>
+        <a href="https://www.gkz-ev.de/"><img src="https://ifi-diagnostik-project.github.io/assets/img/gkz.jpg" style="height:40px;object-fit:contain;border-radius:4px;opacity:.8;" class="img-fluid" alt="GKZ"></a>
+        <a href="https://www.hwk-dresden.de/"><img src="https://ifi-diagnostik-project.github.io/assets/img/hwk.png" style="height:40px;object-fit:contain;border-radius:4px;opacity:.8;" class="img-fluid" alt="HWK Dresden"></a>
+        <a href="https://tu-freiberg.de/"><img src="https://ifi-diagnostik-project.github.io/assets/img/tubaf.png" style="height:40px;object-fit:contain;border-radius:4px;opacity:.8;" class="img-fluid" alt="TU Bergakademie Freiberg"></a>
       </div>
     </div>
   </div>
