@@ -1,12 +1,14 @@
 <!--
-author: Sebastian Zug
-version: 0.0.1
-language: de
-edit: https://github.dev/Ifi-DiAgnostiK-Project/Befragungen/blob/main/Teilnehmende.md
-date: 2025-08-01
-comment: Fragebogen für Auszubildende
-title: Fragebogen
-tags: Umfragen
+author:    Sebastian Zug
+version:   0.0.1
+language:  de
+date:      2025-08-01
+
+title:     Fragebogen
+comment:   Fragebogen für Auszubildende
+tags:      Umfragen
+
+edit:      https://github.dev/Ifi-DiAgnostiK-Project/Befragungen/blob/main/Teilnehmende.md
 
 @style  
 .flex-container {
@@ -28,7 +30,6 @@ tags: Umfragen
     }
 }
 @end
-
 -->
 
 [![LiaScript](https://raw.githubusercontent.com/LiaScript/LiaScript/master/badges/course.svg)](https://liascript.github.io/course/?https://raw.githubusercontent.com/Ifi-DiAgnostiK-Project/Befragungen/refs/heads/main/Teilnehmende.md)

@@ -1,32 +1,29 @@
 <!--
+author:    Volker Göhler
+email:     volker.goehler@informatik.tu-freiberg.de
+version:   0.0.5
+date:      2025-07-28
 
-author: Volker Göhler
+language:  de
+narrator:  Deutsch Female
 
-email:  volker.goehler@informatik.tu-freiberg.de
+edit:      https://github.dev/Ifi-DiAgnostiK-Project/Befragungen/blob/main/Teilnehmerbefragung_HWK.md
 
-version: 0.0.5
-
-language: de
-
-narrator: Deutsch Female
-
-edit: https://github.dev/Ifi-DiAgnostiK-Project/Befragungen/blob/main/Teilnehmerbefragung_HWK.md
-date: 2025-07-28
-icon: https://raw.githubusercontent.com/Ifi-DiAgnostiK-Project/ifi-diagnostik-project.github.io/refs/heads/main/assets/img/Logo_234px.png
-logo: https://upload.wikimedia.org/wikipedia/commons/d/d7/Questionnaire-checklist-completed.png
+icon:      https://raw.githubusercontent.com/Ifi-DiAgnostiK-Project/ifi-diagnostik-project.github.io/refs/heads/main/assets/img/Logo_234px.png
+logo:      https://upload.wikimedia.org/wikipedia/commons/d/d7/Questionnaire-checklist-completed.png
 
 attribute: title image https://pixabay.com/users/472301-472301/, CC0, via Wikimedia Commons
 
-comment:  Teilnehmerbefragung  für ÜLU Kurse
+comment:   Teilnehmerbefragung  für ÜLU Kurse
 
-import: https://raw.githubusercontent.com/Ifi-DiAgnostiK-Project/LiaScript_DragAndDrop_Template/refs/heads/main/README.md
-import: https://raw.githubusercontent.com/Ifi-DiAgnostiK-Project/Piktogramme/refs/heads/main/makros.md
-import: https://raw.githubusercontent.com/Ifi-DiAgnostiK-Project/LiaScript_ImageQuiz/refs/heads/main/README.md
+import:    https://raw.githubusercontent.com/Ifi-DiAgnostiK-Project/LiaScript_DragAndDrop_Template/refs/heads/main/README.md
+           https://raw.githubusercontent.com/Ifi-DiAgnostiK-Project/Piktogramme/refs/heads/main/makros.md
+           https://raw.githubusercontent.com/Ifi-DiAgnostiK-Project/LiaScript_ImageQuiz/refs/heads/main/README.md
 
-title: Teilnehmerbefragung ÜLU
+title:     Teilnehmerbefragung ÜLU
 
-tags: Umfragen,
-      Teilnehmerbefragung
+tags:      Umfragen,
+           Teilnehmerbefragung
 
 @style
 .flex-container {
@@ -55,9 +52,7 @@ tags: Umfragen,
     border: 1px black solid;
     display:inline-block;
 }
-
 @end
-
 -->
 
 # Teilnehmerbefragung ÜLU

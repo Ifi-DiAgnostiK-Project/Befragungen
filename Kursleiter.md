@@ -1,12 +1,16 @@
 <!--
-author: Sebastian Zug, Hilke Domsch, Volker Göhler, André Dietrich
-version: 0.0.2
-language: de
-edit: https://github.dev/Ifi-DiAgnostiK-Project/Befragungen/blob/main/Kursleiter.md
-date: 2025-08-01
-comment: Beobachtungsbogen für Lehrkräfte
-title: Beobachtungsbogen
-tags: Umfragen
+author:    Sebastian Zug, Hilke Domsch, Volker Göhler, André Dietrich
+version:   0.0.2
+language:  de
+date:      2025-08-01
+
+comment:   Beobachtungsbogen für Lehrkräfte
+
+edit:      https://github.dev/Ifi-DiAgnostiK-Project/Befragungen/blob/main/Kursleiter.md
+
+title:     Beobachtungsbogen
+
+tags:      Umfragen
 -->
 
 [![LiaScript](https://raw.githubusercontent.com/LiaScript/LiaScript/master/badges/course.svg)](https://liascript.github.io/course/?https://raw.githubusercontent.com/Ifi-DiAgnostiK-Project/Befragungen/refs/heads/main/Kursleiter.md)
